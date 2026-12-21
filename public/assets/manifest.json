@@ -1,0 +1,11 @@
+{
+  "typescript/Widgets/BlackBoardWidget.ts": {
+    "file": "widgets/black-board/js/black-board-widget.BxyH8bIV.js",
+    "name": "black-board-widget",
+    "src": "typescript/Widgets/BlackBoardWidget.ts",
+    "isEntry": true,
+    "css": [
+      "widgets/black-board/css/black-board-widget.nqEeZnSz.css"
+    ]
+  }
+}
