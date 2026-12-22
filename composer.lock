@@ -43,7 +43,8 @@
                 "issues": "https://github.com/codehq-dk/my-dashboard-interfaces/issues",
                 "source": "https://github.com/codehq-dk/my-dashboard-interfaces/tree/2.0.0"
             },
-            "time": "2026-12-21T12:20:00+00:00"
+            "time": "2026-12-21T12:20:00+00:00",
+            "published-time": "2026-12-21T12:21:18+00:00"
         },
         {
             "name": "psr/container",
@@ -96,22 +97,23 @@
                 "issues": "https://github.com/php-fig/container/issues",
                 "source": "https://github.com/php-fig/container/tree/2.0.2"
             },
-            "time": "2021-11-05T16:47:00+00:00"
+            "time": "2021-11-05T16:47:00+00:00",
+            "published-time": "2021-11-05T16:53:27+00:00"
         }
     ],
     "packages-dev": [
         {
             "name": "codehq-dk/my-dashboard-widget-tester",
-            "version": "1.0.4",
+            "version": "1.0.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codehq-dk/my-dashboard-widget-tester.git",
-                "reference": "c567e936d907cb15f0c4508097ac28face48b079"
+                "reference": "a190fe5934efe8c341c1d349b8066a758f188ae5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-widget-tester/zipball/c567e936d907cb15f0c4508097ac28face48b079",
-                "reference": "c567e936d907cb15f0c4508097ac28face48b079",
+                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-widget-tester/zipball/a190fe5934efe8c341c1d349b8066a758f188ae5",
+                "reference": "a190fe5934efe8c341c1d349b8066a758f188ae5",
                 "shasum": ""
             },
             "require": {
@@ -122,6 +124,9 @@
                 "nyholm/psr7": "^1.8",
                 "nyholm/psr7-server": "^1.1",
                 "slince/di": "^3.0"
+            },
+            "require-dev": {
+                "codehq-dk/my-dashboard-blackboard-widget": "^2.0"
             },
             "type": "library",
             "autoload": {
@@ -142,9 +147,10 @@
             "description": "Mydashboard widget tester for development of new widgets",
             "support": {
                 "issues": "https://github.com/codehq-dk/my-dashboard-widget-tester/issues",
-                "source": "https://github.com/codehq-dk/my-dashboard-widget-tester/tree/1.0.4"
+                "source": "https://github.com/codehq-dk/my-dashboard-widget-tester/tree/1.0.7"
             },
-            "time": "2026-12-21T12:41:00+00:00"
+            "time": "2026-12-22T00:11:37+00:00",
+            "published-time": "2026-12-22T00:13:13+00:00"
         },
         {
             "name": "dflydev/dot-access-data",
@@ -219,7 +225,8 @@
                 "issues": "https://github.com/dflydev/dflydev-dot-access-data/issues",
                 "source": "https://github.com/dflydev/dflydev-dot-access-data/tree/v3.0.3"
             },
-            "time": "2024-07-08T12:26:09+00:00"
+            "time": "2024-07-08T12:26:09+00:00",
+            "published-time": "2024-07-08T12:27:13+00:00"
         },
         {
             "name": "laminas/laminas-httphandlerrunner",
@@ -287,7 +294,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-11-12T14:06:40+00:00"
+            "time": "2026-11-12T14:06:40+00:00",
+            "published-time": "2026-11-12T14:07:18+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -348,7 +356,8 @@
                 "issues": "https://github.com/laravel/serializable-closure/issues",
                 "source": "https://github.com/laravel/serializable-closure"
             },
-            "time": "2026-10-14T21:20:29+00:00"
+            "time": "2026-10-14T21:20:29+00:00",
+            "published-time": "2026-11-10T16:11:08+00:00"
         },
         {
             "name": "league/route",
@@ -438,7 +447,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-11-25T08:10:15+00:00"
+            "time": "2024-11-25T08:10:15+00:00",
+            "published-time": "2024-11-25T08:10:41+00:00"
         },
         {
             "name": "logifire/nano-template",
@@ -481,7 +491,8 @@
                 "issues": "https://github.com/Logifire/nano-template/issues",
                 "source": "https://github.com/Logifire/nano-template/tree/master"
             },
-            "time": "2019-03-12T15:18:28+00:00"
+            "time": "2019-03-12T15:18:28+00:00",
+            "published-time": "2019-03-12T18:03:27+00:00"
         },
         {
             "name": "nikic/fast-route",
@@ -531,7 +542,8 @@
                 "issues": "https://github.com/nikic/FastRoute/issues",
                 "source": "https://github.com/nikic/FastRoute/tree/1.4.0"
             },
-            "time": "2026-12-03T21:49:35+00:00"
+            "time": "2026-12-03T21:49:35+00:00",
+            "published-time": "2026-12-03T21:51:04+00:00"
         },
         {
             "name": "nyholm/psr7",
@@ -609,7 +621,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-26T08:19:16+00:00"
+            "time": "2026-11-26T08:19:16+00:00",
+            "published-time": "2026-11-26T08:20:50+00:00"
         },
         {
             "name": "nyholm/psr7-server",
@@ -675,7 +688,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2023-11-08T09:30:43+00:00"
+            "time": "2023-11-08T09:30:43+00:00",
+            "published-time": "2023-11-08T09:33:01+00:00"
         },
         {
             "name": "psr/http-factory",
@@ -730,7 +744,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-factory"
             },
-            "time": "2024-04-15T12:06:14+00:00"
+            "time": "2024-04-15T12:06:14+00:00",
+            "published-time": "2024-05-10T07:32:19+00:00"
         },
         {
             "name": "psr/http-message",
@@ -783,7 +798,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-message/tree/2.0"
             },
-            "time": "2023-04-04T09:54:51+00:00"
+            "time": "2023-04-04T09:54:51+00:00",
+            "published-time": "2023-04-04T09:55:35+00:00"
         },
         {
             "name": "psr/http-server-handler",
@@ -839,7 +855,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-server-handler/tree/1.0.2"
             },
-            "time": "2023-04-10T20:06:20+00:00"
+            "time": "2023-04-10T20:06:20+00:00",
+            "published-time": "2023-04-10T20:07:30+00:00"
         },
         {
             "name": "psr/http-server-middleware",
@@ -896,7 +913,8 @@
                 "issues": "https://github.com/php-fig/http-server-middleware/issues",
                 "source": "https://github.com/php-fig/http-server-middleware/tree/1.0.2"
             },
-            "time": "2023-04-11T06:14:47+00:00"
+            "time": "2023-04-11T06:14:47+00:00",
+            "published-time": "2023-04-11T06:15:22+00:00"
         },
         {
             "name": "psr/simple-cache",
@@ -947,7 +965,8 @@
             "support": {
                 "source": "https://github.com/php-fig/simple-cache/tree/3.0.0"
             },
-            "time": "2021-10-29T13:26:27+00:00"
+            "time": "2021-10-29T13:26:27+00:00",
+            "published-time": "2021-10-29T13:27:19+00:00"
         },
         {
             "name": "slince/di",
@@ -1000,7 +1019,8 @@
                 "issues": "https://github.com/slince/di/issues",
                 "source": "https://github.com/slince/di/tree/3.2.3"
             },
-            "time": "2023-06-16T15:05:09+00:00"
+            "time": "2023-06-16T15:05:09+00:00",
+            "published-time": "2023-06-16T15:22:16+00:00"
         }
     ],
     "aliases": [],
@@ -1010,5 +1030,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }

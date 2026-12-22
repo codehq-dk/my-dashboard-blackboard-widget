@@ -3,6 +3,12 @@
 
 --------------------
 
+## Version 2.0.1
+22-12-2026
+### Changes
+* Added README.md
+* Updated to newest widget tester
+
 ## Version 2.0.0
 21-12-2026
 ### Changes
