@@ -13,8 +13,6 @@ composer require-dev codehq-dk/my-dashboard-blackboard-widget
 
 # Setup
 
-Create an public/index.php file with the following content. Replace <your-widget-name> with your widget type name e.g. BlackboardWidget
-
 ```php
 <?php
 
