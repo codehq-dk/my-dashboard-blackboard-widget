@@ -3,6 +3,11 @@
 
 --------------------
 
+## Version 2.0.2
+22-12-2026
+### Changes
+* Correct README.md
+
 ## Version 2.0.1
 22-12-2026
 ### Changes
