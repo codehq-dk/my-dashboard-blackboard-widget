@@ -3,6 +3,12 @@
 
 --------------------
 
+## Version 2.0.3
+22-12-2026
+### Changes
+* Updated to newest widget tester
+* Updated to `codehq-dk/my-dashboard-interfaces` 3.0.0
+
 ## Version 2.0.2
 22-12-2026
 ### Changes

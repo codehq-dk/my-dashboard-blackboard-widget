@@ -30,5 +30,10 @@ class BlackBoardWidgetType implements WidgetType
     {
         return false;
     }
+
+    public function getPromotionHtml(): string
+    {
+        return 'Tavle widget. Skriv korte beskeder på dit dashboard';
+    }
 }
 

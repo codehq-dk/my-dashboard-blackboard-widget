@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "59d821b9fc393611752875215f8573dc",
+    "content-hash": "6f9363292c3ef7dbb45299cf1727123c",
     "packages": [
         {
             "name": "codehq-dk/my-dashboard-interfaces",
-            "version": "2.0.0",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codehq-dk/my-dashboard-interfaces.git",
-                "reference": "a9b84ab03f95bb21dadf7a99630b24e28fead6f3"
+                "reference": "84bf80763188c5f354921d88c6ef32a08ebe3e27"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-interfaces/zipball/a9b84ab03f95bb21dadf7a99630b24e28fead6f3",
-                "reference": "a9b84ab03f95bb21dadf7a99630b24e28fead6f3",
+                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-interfaces/zipball/84bf80763188c5f354921d88c6ef32a08ebe3e27",
+                "reference": "84bf80763188c5f354921d88c6ef32a08ebe3e27",
                 "shasum": ""
             },
             "require": {
@@ -41,10 +41,10 @@
             "description": "Mydashboard interface package to be used when building a new widget",
             "support": {
                 "issues": "https://github.com/codehq-dk/my-dashboard-interfaces/issues",
-                "source": "https://github.com/codehq-dk/my-dashboard-interfaces/tree/2.0.0"
+                "source": "https://github.com/codehq-dk/my-dashboard-interfaces/tree/3.0.0"
             },
-            "time": "2026-12-21T12:20:00+00:00",
-            "published-time": "2026-12-21T12:21:18+00:00"
+            "time": "2026-12-22T07:02:51+00:00",
+            "published-time": "2026-12-22T07:03:50+00:00"
         },
         {
             "name": "psr/container",
@@ -104,29 +104,26 @@
     "packages-dev": [
         {
             "name": "codehq-dk/my-dashboard-widget-tester",
-            "version": "1.0.7",
+            "version": "1.0.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codehq-dk/my-dashboard-widget-tester.git",
-                "reference": "a190fe5934efe8c341c1d349b8066a758f188ae5"
+                "reference": "5ee6a52272d080f2a74d30a59920160628a4b15b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-widget-tester/zipball/a190fe5934efe8c341c1d349b8066a758f188ae5",
-                "reference": "a190fe5934efe8c341c1d349b8066a758f188ae5",
+                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-widget-tester/zipball/5ee6a52272d080f2a74d30a59920160628a4b15b",
+                "reference": "5ee6a52272d080f2a74d30a59920160628a4b15b",
                 "shasum": ""
             },
             "require": {
-                "codehq-dk/my-dashboard-interfaces": "^2.0",
+                "codehq-dk/my-dashboard-interfaces": "3.0",
                 "laminas/laminas-httphandlerrunner": "^2.10",
                 "league/route": "^6.0",
                 "logifire/nano-template": "^0.2.0",
                 "nyholm/psr7": "^1.8",
                 "nyholm/psr7-server": "^1.1",
                 "slince/di": "^3.0"
-            },
-            "require-dev": {
-                "codehq-dk/my-dashboard-blackboard-widget": "^2.0"
             },
             "type": "library",
             "autoload": {
@@ -147,10 +144,10 @@
             "description": "Mydashboard widget tester for development of new widgets",
             "support": {
                 "issues": "https://github.com/codehq-dk/my-dashboard-widget-tester/issues",
-                "source": "https://github.com/codehq-dk/my-dashboard-widget-tester/tree/1.0.7"
+                "source": "https://github.com/codehq-dk/my-dashboard-widget-tester/tree/1.0.8"
             },
-            "time": "2026-12-22T00:11:37+00:00",
-            "published-time": "2026-12-22T00:13:13+00:00"
+            "time": "2026-12-22T07:17:17+00:00",
+            "published-time": "2026-12-22T07:18:07+00:00"
         },
         {
             "name": "dflydev/dot-access-data",
