@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6f9363292c3ef7dbb45299cf1727123c",
+    "content-hash": "f9e61af3c5e80c34b4f528ff84286559",
     "packages": [
         {
             "name": "codehq-dk/my-dashboard-interfaces",
-            "version": "3.0.0",
+            "version": "4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codehq-dk/my-dashboard-interfaces.git",
-                "reference": "84bf80763188c5f354921d88c6ef32a08ebe3e27"
+                "reference": "349331e48bfdd70702f9d61ad5711e6fab81234a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-interfaces/zipball/84bf80763188c5f354921d88c6ef32a08ebe3e27",
-                "reference": "84bf80763188c5f354921d88c6ef32a08ebe3e27",
+                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-interfaces/zipball/349331e48bfdd70702f9d61ad5711e6fab81234a",
+                "reference": "349331e48bfdd70702f9d61ad5711e6fab81234a",
                 "shasum": ""
             },
             "require": {
@@ -41,10 +41,10 @@
             "description": "Mydashboard interface package to be used when building a new widget",
             "support": {
                 "issues": "https://github.com/codehq-dk/my-dashboard-interfaces/issues",
-                "source": "https://github.com/codehq-dk/my-dashboard-interfaces/tree/3.0.0"
+                "source": "https://github.com/codehq-dk/my-dashboard-interfaces/tree/4.0.0"
             },
-            "time": "2026-12-22T07:02:51+00:00",
-            "published-time": "2026-12-22T07:03:50+00:00"
+            "time": "2026-12-30T23:07:13+00:00",
+            "published-time": "2026-12-30T23:08:49+00:00"
         },
         {
             "name": "psr/container",
@@ -104,20 +104,20 @@
     "packages-dev": [
         {
             "name": "codehq-dk/my-dashboard-widget-tester",
-            "version": "1.0.8",
+            "version": "1.0.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codehq-dk/my-dashboard-widget-tester.git",
-                "reference": "5ee6a52272d080f2a74d30a59920160628a4b15b"
+                "reference": "a779ab7f7f6d31acf051876ce464796a82532ce1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-widget-tester/zipball/5ee6a52272d080f2a74d30a59920160628a4b15b",
-                "reference": "5ee6a52272d080f2a74d30a59920160628a4b15b",
+                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-widget-tester/zipball/a779ab7f7f6d31acf051876ce464796a82532ce1",
+                "reference": "a779ab7f7f6d31acf051876ce464796a82532ce1",
                 "shasum": ""
             },
             "require": {
-                "codehq-dk/my-dashboard-interfaces": "3.0",
+                "codehq-dk/my-dashboard-interfaces": "4.0",
                 "laminas/laminas-httphandlerrunner": "^2.10",
                 "league/route": "^6.0",
                 "logifire/nano-template": "^0.2.0",
@@ -144,10 +144,10 @@
             "description": "Mydashboard widget tester for development of new widgets",
             "support": {
                 "issues": "https://github.com/codehq-dk/my-dashboard-widget-tester/issues",
-                "source": "https://github.com/codehq-dk/my-dashboard-widget-tester/tree/1.0.8"
+                "source": "https://github.com/codehq-dk/my-dashboard-widget-tester/tree/1.0.11"
             },
-            "time": "2026-12-22T07:17:17+00:00",
-            "published-time": "2026-12-22T07:18:07+00:00"
+            "time": "2026-12-31T00:13:39+00:00",
+            "published-time": "2026-12-31T00:14:32+00:00"
         },
         {
             "name": "dflydev/dot-access-data",

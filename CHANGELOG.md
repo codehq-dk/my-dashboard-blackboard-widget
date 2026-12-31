@@ -3,6 +3,13 @@
 
 --------------------
 
+## Version 2.0.4
+31-12-2026
+### Changes
+* Updated to Bulma Css styling
+* Updated to newest widget tester
+* Updated to `codehq-dk/my-dashboard-interfaces` 4.0.0
+
 ## Version 2.0.3
 22-12-2026
 ### Changes
